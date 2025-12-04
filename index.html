@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honey Store | Pure Nature's Gold</title>
+    <meta name="description"
+        content="Premium organic honey directly from nature to your table. Experience the taste of pure gold.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo" data-i18n="logo">Honey Store.</a>
+
+            <div class="nav-actions">
+                <button class="lang-btn" aria-label="Switch Language">AR</button>
+                <button class="cart-btn" aria-label="Open Cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="mobile-menu-btn" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home" data-i18n="nav_home">Home</a></li>
+                <li><a href="#products" data-i18n="nav_shop">Shop</a></li>
+                <li><a href="#about" data-i18n="nav_about">Our Story</a></li>
+                <li><a href="#contact" class="btn-primary small" data-i18n="nav_contact">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="tagline" data-i18n="hero_tagline">100% Organic & Pure</span>
+                <h1 data-i18n="hero_title">Nature's Golden Elixir</h1>
+                <p data-i18n="hero_desc">Experience the richest, most authentic honey harvested with care from
+                    sustainable hives. Pure, raw,
+                    and unfiltered.</p>
+                <div class="hero-btns">
+                    <a href="#products" class="btn-primary" data-i18n="btn_shop">Shop Collection</a>
+                    <a href="#about" class="btn-secondary" data-i18n="btn_learn">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <!-- Image will be generated -->
+                <img src="images/hero-honey.png" alt="Jar of premium golden honey" class="hero-img">
+            </div>
+        </div>
+    </header>
+
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="products_title">Our Collections</h2>
+                <p data-i18n="products_subtitle">Hand-picked varieties for every taste</p>
+            </div>
+            <div class="product-grid">
+                <article class="product-card">
+                    <div class="product-img-box">
+                        <img src="images/product-1.png" alt="Wildflower Honey">
+                    </div>
+                    <div class="product-info">
+                        <h3 data-i18n="prod_wildflower">Wildflower Honey</h3>
+                        <p class="price">$18.00</p>
+                        <button class="btn-text add-to-cart" data-id="1" data-name="Wildflower Honey" data-price="18.00"
+                            data-img="images/product-1.png" data-i18n="btn_add_cart">Add to Cart &rarr;</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-img-box">
+                        <img src="images/product-2.png" alt="Manuka Honey">
+                    </div>
+                    <div class="product-info">
+                        <h3 data-i18n="prod_manuka">Raw Manuka</h3>
+                        <p class="price">$35.00</p>
+                        <button class="btn-text add-to-cart" data-id="2" data-name="Raw Manuka" data-price="35.00"
+                            data-img="images/product-2.png" data-i18n="btn_add_cart">Add to Cart &rarr;</button>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-img-box">
+                        <img src="images/product-3.png" alt="Acacia Honey">
+                    </div>
+                    <div class="product-info">
+                        <h3 data-i18n="prod_acacia">Pure Acacia</h3>
+                        <p class="price">$22.00</p>
+                        <button class="btn-text add-to-cart" data-id="3" data-name="Pure Acacia" data-price="22.00"
+                            data-img="images/product-3.png" data-i18n="btn_add_cart">Add to Cart &rarr;</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container about-container">
+            <div class="about-image">
+                <img src="images/beekeeper.png" alt="Beekeeper harvesting honey">
+            </div>
+            <div class="about-content">
+                <h2 data-i18n="about_title">From Hive to Home</h2>
+                <p data-i18n="about_desc">We believe in sustainable beekeeping that respects nature. Our honey is never
+                    heated or processed,
+                    preserving all the natural enzymes and health benefits.</p>
+                <ul class="features-list">
+                    <li><span>✓</span> <span data-i18n="feat_raw">100% Raw & Unfiltered</span></li>
+                    <li><span>✓</span> <span data-i18n="feat_sustainable">Sustainably Sourced</span></li>
+                    <li><span>✓</span> <span data-i18n="feat_tested">Lab Tested for Purity</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <h3 data-i18n="logo">Honey Store.</h3>
+                <p data-i18n="footer_tagline">Sweetening lives, naturally.</p>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer_shop">Shop</h4>
+                <ul>
+                    <li><a href="#" data-i18n="footer_all">All Products</a></li>
+                    <li><a href="#" data-i18n="footer_gift">Gift Sets</a></li>
+                    <li><a href="#" data-i18n="footer_sub">Subscription</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer_company">Company</h4>
+                <ul>
+                    <li><a href="#" data-i18n="footer_about">About Us</a></li>
+                    <li><a href="#" data-i18n="footer_sus">Sustainability</a></li>
+                    <li><a href="#" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4 data-i18n="footer_stay">Stay Sweet</h4>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" data-i18n-placeholder="placeholder_email">
+                    <button type="submit" class="btn-primary" data-i18n="btn_subscribe">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="copyright">&copy; 2025 Honey Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay"></div>
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h3 data-i18n="cart_title">Your Cart</h3>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div class="cart-items">
+            <!-- Cart items will be injected here -->
+            <div class="cart-empty" data-i18n="cart_empty">Your cart is empty.</div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span data-i18n="cart_total">Total:</span>
+                <span class="total-amount">$0.00</span>
+            </div>
+            <button class="btn-primary checkout-btn" data-i18n="btn_checkout">Checkout</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
